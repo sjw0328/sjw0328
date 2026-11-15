@@ -33,10 +33,16 @@
 pip install matchum
 ```
 
-- 오류(ERROR) · 문맥 의존(WARNING) 2단계 판정
-- `py-hanspell` 호환 계층, 명령줄 도구
-- Release 발행 시 테스트 후 PyPI 자동 배포 (Trusted Publishing)
-- 규칙 한 줄 + 예문 두 개로 기여 가능
+**장점**
+- **오프라인 동작** — 외부 맞춤법 서비스에 접속하지 않는 방식이라 서비스 변경·차단의 영향을 받지 않고, 검사할 글이 밖으로 나가지 않습니다.
+- **의존성 0개** — 파이썬 표준 라이브러리만 사용합니다.
+- **쉬운 이전** — 기존 `py-hanspell` 코드는 import 한 줄만 바꾸면 됩니다.
+- **2단계 판정** — 틀린 표기(ERROR)만 자동 교정하고, 문맥에 따라 맞을 수 있는 표기(WARNING)는 선택해서 반영합니다.
+- **사용자 설정** — 규칙 추가, 특정 규칙 끄기, 예외 표기, 분류별(맞춤법·띄어쓰기·문체) 검사.
+- **명령줄 도구** 포함, Release 발행 시 테스트 후 PyPI 자동 배포(Trusted Publishing).
+- **기여가 쉬움** — 규칙 한 줄 + 예문 두 개.
+
+<sub>개발 초기(0.x) 버전입니다. 등록된 규칙만 검출하므로 결과는 참고용입니다.</sub>
 
 </td>
 <td width="50%" valign="top">
@@ -58,10 +64,16 @@ from pyi_doctor import Project, build_all
 build_all(Project(entry="main.py", name="MyApp"))
 ```
 
-- onedir/onefile 빌드 + Inno Setup 설치 마법사
-- 격리 환경 실행 테스트 ("내 PC에서만 됨" 점검)
-- 백신 오탐 위험 요인 진단 (PE 분석)
-- 번들 라이선스 목록 · CycloneDX SBOM 생성
+**장점**
+- **리눅스·macOS에서도 빌드** — 리눅스에서는 리눅스용 포터블 빌드를, `--target win`으로는 Wine 없이 Windows x64 exe까지 만듭니다(실험 기능). 설치 프로그램만 만드는 pynsist와 달리 포터블 폴더·단일 exe·설치 스크립트를 함께 만듭니다.
+- **한 번 호출로 배포 준비** — 포터블 exe, 설치 마법사, 실행 테스트, 오탐 진단, 라이선스 목록까지 한 번에 처리합니다.
+- **"내 PC에서만 됨" 점검** — 파이썬 환경을 뺀 상태에서 빌드를 실행해 보고, 누락 모듈·데이터·DLL을 해결 힌트와 함께 알려줍니다.
+- **백신 오탐 위험 진단** — UPX, onefile, 버전 정보·서명 없음 등 위험 요인을 점수로 보여주고, 오탐 신고서에 쓸 문서를 만들어 줍니다.
+- **설치 마법사** — 고정 AppId로 업그레이드 설치, 사용자 단위 설치, 한국어 포함 다국어, 바로가기·제거 프로그램.
+- **라이선스·보안 문서 자동 생성** — 재배포 라이선스 목록, CycloneDX SBOM, SHA256SUMS.
+- **끝까지 진행** — Inno Setup이 없는 등 한 단계가 안 되어도 나머지 단계는 계속 진행합니다.
+
+<sub>설치 마법사 컴파일은 Windows에서만 됩니다. 크로스 빌드는 tkinter를 지원하지 않으며, 배포 전 Windows에서 실행 확인이 필요합니다.</sub>
 
 [저장소](https://github.com/sjw0328/pyi-doctor) · [PyPI](https://pypi.org/project/pyi-doctor/) · [한국어 문서](https://github.com/sjw0328/pyi-doctor/blob/main/README.ko.md) · [변경 이력](https://github.com/sjw0328/pyi-doctor/blob/main/CHANGELOG.md)
 
@@ -75,7 +87,14 @@ Windows PC 최적화 도구. 성능 카운터로 상태를 측정하고, 효과�
 [![OpenSSF Baseline](https://www.bestpractices.dev/projects/15412/baseline)](https://www.bestpractices.dev/en/projects/15412/baseline-1)
 ![License: GPL-3.0](https://img.shields.io/badge/license-GPL--3.0-111111?style=flat-square)
 
-`Python` `CustomTkinter` `PyInstaller` `Inno Setup` — 안전 부스트 / 최대 부스트 2단계 모드 · CPU 온도 감시와 자체 스로틀링 · 파괴적 작업은 확인 창과 백업을 먼저 거침
+`Python` `CustomTkinter` `PyInstaller` `Inno Setup`
+
+**장점**
+- **측정 기반** — 성능 카운터로 현재 상태를 재고, 효과가 있을 만한 작업만 고릅니다.
+- **2단계 모드** — 안전 부스트와 최대 부스트 중 선택합니다.
+- **온도 감시** — CPU 온도를 보면서 스스로 강도를 낮춥니다.
+- **되돌릴 수 있게** — 시스템을 바꾸는 작업은 확인 창과 백업을 먼저 거칩니다.
+- **소스 공개** — GPL-3.0으로 코드를 직접 확인할 수 있습니다.
 
 ---
 
