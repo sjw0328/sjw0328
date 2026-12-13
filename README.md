@@ -98,6 +98,25 @@ Windows PC 최적화 도구. 성능 카운터로 상태를 측정하고, 효과�
 
 ---
 
+## 오픈소스 기여
+
+**Pull Request**
+
+| 프로젝트 | 내용 | 상태 |
+|---|---|---|
+| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | marimo용 hook 추가 — 웹 프런트엔드 데이터 파일·배포 메타데이터·동적으로 불러오는 `pymdownx` 모듈 수집, 테스트 2개 ([#1070](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070)) | 리뷰 중 |
+| [mdn/translated-content](https://github.com/mdn/translated-content) | MDN 한국어 문서 맞춤법 수정 ([#41156](https://github.com/mdn/translated-content/pull/41156), [#41157](https://github.com/mdn/translated-content/pull/41157)) | 리뷰 중 |
+
+**PyInstaller 앱 백신 오탐 대응 조언**
+
+| 프로젝트 | 내용 |
+|---|---|
+| [hubeiqiao/foreverlink](https://github.com/hubeiqiao/foreverlink/issues/8) | 부트로더 소스 빌드·UPX 미사용·버전 정보 추가를 제안, v0.4.31 빌드에 반영됨 |
+| [6uhrmittag/Overwatch-YapTracker](https://github.com/6uhrmittag/Overwatch-YapTracker/issues/738) | 오탐 원인과 대응 방법, pyi-doctor 진단 방법을 안내, 빌드 개선 작업 진행 중 |
+| [Werseter/umadump](https://github.com/Werseter/umadump/issues/12) | 부트로더 소스 빌드 등 대응 방법을 제안 |
+
+---
+
 ## 운영 중인 서비스
 
 | 서비스 | 내용 | 스택 |
