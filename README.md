@@ -104,7 +104,7 @@ Windows PC optimization tool. Measures system state with performance counters an
 
 | Project | Change | Status |
 |---|---|---|
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for marimo — collects web frontend data files, distribution metadata and dynamically imported `pymdownx` modules, with 2 tests ([#1070](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070)) | In review |
+| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for marimo — collects web frontend data files, distribution metadata and dynamically imported `pymdownx` modules, with 2 tests ([#1070](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070)) | Merged |
 | [mdn/translated-content](https://github.com/mdn/translated-content) | Korean spelling fixes in MDN docs ([#41156](https://github.com/mdn/translated-content/pull/41156), [#41157](https://github.com/mdn/translated-content/pull/41157)) | In review |
 
 **Antivirus false-positive help for PyInstaller apps**
