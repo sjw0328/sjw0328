@@ -111,7 +111,7 @@ Windows PC 최적화 도구. 성능 카운터로 상태를 측정하고, 효과�
 
 | 프로젝트 | 내용 |
 |---|---|
-| [hubeiqiao/foreverlink](https://github.com/hubeiqiao/foreverlink/issues/8) | 부트로더 소스 빌드·UPX 미사용·버전 정보 추가를 제안, v0.4.31 빌드에 반영됨 |
+| [hubeiqiao/foreverlink](https://github.com/hubeiqiao/foreverlink/issues/8) | 부트로더 소스 빌드·UPX 미사용·버전 정보 추가를 제안 — 관리자가 제안을 따라 [v0.4.31](https://github.com/hubeiqiao/foreverlink/releases/tag/v0.4.31) 설치 파일을 CI에서 소스 빌드한 부트로더, UPX 없음, 버전 정보 포함으로 다시 빌드 ([관리자 답변](https://github.com/hubeiqiao/foreverlink/issues/8#issuecomment-7681062338)) |
 | [6uhrmittag/Overwatch-YapTracker](https://github.com/6uhrmittag/Overwatch-YapTracker/issues/738) | 오탐 원인과 대응 방법, pyi-doctor 진단 방법을 안내, 빌드 개선 작업 진행 중 |
 | [Werseter/umadump](https://github.com/Werseter/umadump/issues/12) | 부트로더 소스 빌드 등 대응 방법을 제안 |
 | [PellelNitram/xournalpp_htr](https://github.com/PellelNitram/xournalpp_htr/issues/215) | 빌드 설정을 분석해 부트로더 소스 빌드·버전 정보·아이콘 추가, 오픈소스용 무료 코드 서명 인증서를 제안 |
