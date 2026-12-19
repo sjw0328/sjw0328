@@ -100,34 +100,44 @@ Windows PC optimization tool. Measures system state with performance counters an
 
 ## Open-source contributions
 
-### PyInstaller — 7 merged pull requests
+<div align="center">
 
-[pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) holds the hooks that tell PyInstaller which extra files a library needs. Without the right hook, an app that uses the library can fail after it is packaged into an exe. Each pull request below adds a hook and a test.
+[![PyInstaller](https://img.shields.io/badge/PyInstaller-7%20merged%20PRs-8250df?style=for-the-badge&logo=python&logoColor=white)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pulls?q=is%3Apr+author%3Asjw0328+is%3Amerged)
+[![MDN Web Docs](https://img.shields.io/badge/MDN%20Web%20Docs-2%20PRs-111111?style=for-the-badge&logo=mdnwebdocs&logoColor=white)](https://github.com/mdn/translated-content/pulls?q=is%3Apr+author%3Asjw0328)
+[![False-positive help](https://img.shields.io/badge/Antivirus%20help-4%20projects-111111?style=for-the-badge)](#help-with-antivirus-false-positives)
 
-| Library | What was missing in packaged apps | PR |
-|---|---|---|
-| marimo | Web frontend files, package metadata and modules imported at runtime | [#1070](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070) |
-| magika | The ONNX model and config files | [#1072](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1072) |
-| litellm | Submodules imported from native code, and package data files | [#1073](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1073) |
-| pyfiglet | Font files | [#1077](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1077) |
-| xnat | A source file the library reads at import time | [#1079](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1079) |
-| pyvis | HTML templates and JavaScript/CSS files | [#1080](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1080) |
-| libsvm-official | The shared library loaded through `ctypes` | [#1081](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1081) |
+</div>
+
+### PyInstaller hooks
+
+Hooks tell [PyInstaller](https://github.com/pyinstaller/pyinstaller-hooks-contrib) which extra files a library needs. Without the right hook, an app that uses the library can fail after it is packaged into an exe. Each pull request adds a hook and a test, reviewed by the PyInstaller maintainers.
+
+| Library | What was missing in packaged apps | Pull request |
+|:--|:--|:--:|
+| **`marimo`** | Web frontend files, package metadata, runtime imports | [![#1070](https://img.shields.io/badge/%231070-merged-8250df?style=flat-square&logo=github)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070) |
+| **`magika`** | ONNX model and config files | [![#1072](https://img.shields.io/badge/%231072-merged-8250df?style=flat-square&logo=github)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1072) |
+| **`litellm`** | Submodules imported from native code, package data | [![#1073](https://img.shields.io/badge/%231073-merged-8250df?style=flat-square&logo=github)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1073) |
+| **`pyfiglet`** | Font files | [![#1077](https://img.shields.io/badge/%231077-merged-8250df?style=flat-square&logo=github)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1077) |
+| **`xnat`** | A source file read at import time | [![#1079](https://img.shields.io/badge/%231079-merged-8250df?style=flat-square&logo=github)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1079) |
+| **`pyvis`** | HTML templates and JavaScript/CSS files | [![#1080](https://img.shields.io/badge/%231080-merged-8250df?style=flat-square&logo=github)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1080) |
+| **`libsvm-official`** | Shared library loaded through `ctypes` | [![#1081](https://img.shields.io/badge/%231081-merged-8250df?style=flat-square&logo=github)](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1081) |
 
 ### MDN Web Docs
 
-Korean spelling fixes in [mdn/translated-content](https://github.com/mdn/translated-content) ([#41156](https://github.com/mdn/translated-content/pull/41156), [#41157](https://github.com/mdn/translated-content/pull/41157)) — in review.
+| Change | Pull request |
+|:--|:--:|
+| Korean spelling fixes in [mdn/translated-content](https://github.com/mdn/translated-content) | [![#41156](https://img.shields.io/badge/%2341156-in%20review-1f883d?style=flat-square&logo=github)](https://github.com/mdn/translated-content/pull/41156) [![#41157](https://img.shields.io/badge/%2341157-in%20review-1f883d?style=flat-square&logo=github)](https://github.com/mdn/translated-content/pull/41157) |
 
 ### Help with antivirus false positives
 
 Apps built with PyInstaller are sometimes flagged by antivirus software. I left build suggestions in these projects' issues.
 
 | Project | Suggestion | Result |
-|---|---|---|
-| [hubeiqiao/foreverlink](https://github.com/hubeiqiao/foreverlink/issues/8) | Source-built bootloader, no UPX, version info | Applied in [v0.4.31](https://github.com/hubeiqiao/foreverlink/releases/tag/v0.4.31) ([reply](https://github.com/hubeiqiao/foreverlink/issues/8#issuecomment-7681062338)) |
-| [6uhrmittag/Overwatch-YapTracker](https://github.com/6uhrmittag/Overwatch-YapTracker/issues/738) | Likely causes, fixes and a pyi-doctor check | In progress |
-| [PellelNitram/xournalpp_htr](https://github.com/PellelNitram/xournalpp_htr/issues/215) | Build spec review: bootloader, version info, icon, free code signing | Suggested |
-| [Werseter/umadump](https://github.com/Werseter/umadump/issues/12) | Source-built bootloader | Suggested |
+|:--|:--|:--:|
+| [hubeiqiao/foreverlink](https://github.com/hubeiqiao/foreverlink/issues/8) | Source-built bootloader, no UPX, version info | [![applied](https://img.shields.io/badge/applied-v0.4.31-8250df?style=flat-square)](https://github.com/hubeiqiao/foreverlink/releases/tag/v0.4.31) |
+| [6uhrmittag/Overwatch-YapTracker](https://github.com/6uhrmittag/Overwatch-YapTracker/issues/738) | Likely causes, fixes, pyi-doctor check | ![in progress](https://img.shields.io/badge/in%20progress-1f883d?style=flat-square) |
+| [PellelNitram/xournalpp_htr](https://github.com/PellelNitram/xournalpp_htr/issues/215) | Build spec review: bootloader, version info, icon, code signing | ![suggested](https://img.shields.io/badge/suggested-555555?style=flat-square) |
+| [Werseter/umadump](https://github.com/Werseter/umadump/issues/12) | Source-built bootloader | ![suggested](https://img.shields.io/badge/suggested-555555?style=flat-square) |
 
 ---
 
