@@ -100,27 +100,34 @@ Windows PC optimization tool. Measures system state with performance counters an
 
 ## Open-source contributions
 
-**Pull requests**
+### PyInstaller — 7 merged pull requests
 
-| Project | Change | Status |
+[pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) holds the hooks that tell PyInstaller which extra files a library needs. Without the right hook, an app that uses the library can fail after it is packaged into an exe. Each pull request below adds a hook and a test.
+
+| Library | What was missing in packaged apps | PR |
 |---|---|---|
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for marimo — collects web frontend data files, distribution metadata and dynamically imported `pymdownx` modules, with 2 tests ([#1070](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070)) | Merged |
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for magika — collects the ONNX model and config data files that `Magika()` loads at runtime, with a test ([#1072](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1072)) | Merged |
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for litellm — adds `litellm.rust_bridge` submodules imported from native code as hidden imports and collects package data files, with a test ([#1073](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1073)) | Merged |
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for pyfiglet — collects the font data files that pyfiglet loads via `importlib.resources`, with a test ([#1077](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1077)) | Merged |
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for xnat — collects `xnat.header` in source form, which `xnat.convert_xsd` reads at import time, with a test ([#1079](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1079)) | Merged |
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for pyvis — collects the HTML templates and JavaScript/CSS resources used by `Network.write_html()`, with a test ([#1080](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1080)) | Merged |
-| [pyinstaller/pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) | Hook for libsvm-official — adds the shared library that `libsvm` loads via `ctypes` as a hidden import, with a test ([#1081](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1081)) | Merged |
-| [mdn/translated-content](https://github.com/mdn/translated-content) | Korean spelling fixes in MDN docs ([#41156](https://github.com/mdn/translated-content/pull/41156), [#41157](https://github.com/mdn/translated-content/pull/41157)) | In review |
+| marimo | Web frontend files, package metadata and modules imported at runtime | [#1070](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070) |
+| magika | The ONNX model and config files | [#1072](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1072) |
+| litellm | Submodules imported from native code, and package data files | [#1073](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1073) |
+| pyfiglet | Font files | [#1077](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1077) |
+| xnat | A source file the library reads at import time | [#1079](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1079) |
+| pyvis | HTML templates and JavaScript/CSS files | [#1080](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1080) |
+| libsvm-official | The shared library loaded through `ctypes` | [#1081](https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1081) |
 
-**Antivirus false-positive help for PyInstaller apps**
+### MDN Web Docs
 
-| Project | Help |
-|---|---|
-| [hubeiqiao/foreverlink](https://github.com/hubeiqiao/foreverlink/issues/8) | Suggested building the bootloader from source, dropping UPX and adding version info — the maintainer rebuilt the [v0.4.31](https://github.com/hubeiqiao/foreverlink/releases/tag/v0.4.31) installer with a source-built bootloader, no UPX and a version resource ([maintainer reply](https://github.com/hubeiqiao/foreverlink/issues/8#issuecomment-7681062338)) |
-| [6uhrmittag/Overwatch-YapTracker](https://github.com/6uhrmittag/Overwatch-YapTracker/issues/738) | Explained the likely causes, fixes and how to check with pyi-doctor; build changes in progress |
-| [Werseter/umadump](https://github.com/Werseter/umadump/issues/12) | Suggested fixes such as building the bootloader from source |
-| [PellelNitram/xournalpp_htr](https://github.com/PellelNitram/xournalpp_htr/issues/215) | Reviewed the build spec and suggested a source-built bootloader, version info, an icon and a free open-source code signing certificate |
+Korean spelling fixes in [mdn/translated-content](https://github.com/mdn/translated-content) ([#41156](https://github.com/mdn/translated-content/pull/41156), [#41157](https://github.com/mdn/translated-content/pull/41157)) — in review.
+
+### Help with antivirus false positives
+
+Apps built with PyInstaller are sometimes flagged by antivirus software. I left build suggestions in these projects' issues.
+
+| Project | Suggestion | Result |
+|---|---|---|
+| [hubeiqiao/foreverlink](https://github.com/hubeiqiao/foreverlink/issues/8) | Source-built bootloader, no UPX, version info | Applied in [v0.4.31](https://github.com/hubeiqiao/foreverlink/releases/tag/v0.4.31) ([reply](https://github.com/hubeiqiao/foreverlink/issues/8#issuecomment-7681062338)) |
+| [6uhrmittag/Overwatch-YapTracker](https://github.com/6uhrmittag/Overwatch-YapTracker/issues/738) | Likely causes, fixes and a pyi-doctor check | In progress |
+| [PellelNitram/xournalpp_htr](https://github.com/PellelNitram/xournalpp_htr/issues/215) | Build spec review: bootloader, version info, icon, free code signing | Suggested |
+| [Werseter/umadump](https://github.com/Werseter/umadump/issues/12) | Source-built bootloader | Suggested |
 
 ---
 
