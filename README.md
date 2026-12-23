@@ -1,25 +1,28 @@
-<img src="assets/hero.svg" width="100%" alt="Juwon Seo. Founder & Maintainer of matchum and pyi-doctor. South Korea.">
+<img src="assets/hero.svg" width="100%" alt="Juwon Seo. Founder & Maintainer of matchum and pyi-doctor. OMEGA SYSTEMS, South Korea.">
 
 <div align="center">
 
-# Juwon Seo · 서주원
+**Juwon Seo (서주원)** · Founder & Maintainer of **[matchum](https://github.com/sjw0328/matchum)** / **[pyi-doctor](https://github.com/sjw0328/pyi-doctor)**<br>
+Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation) · Python Software Foundation Contributing Member
 
-### Founder & Maintainer of [matchum](https://github.com/sjw0328/matchum) / [pyi-doctor](https://github.com/sjw0328/pyi-doctor)
+**One student. Zero teammates. 21,000+ downloads.**
 
-Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation) & OMEGA SYSTEMS<br>
-Python Software Foundation Contributing Member
-
-### One student. Zero teammates. 21,000+ downloads.
-
-[![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=for-the-badge)](https://juwonseo.pages.dev/)
-[![Profile](https://img.shields.io/badge/Profile-pinnn.me-111111?style=for-the-badge)](https://pinnn.me/@seodes105)
-[![Email](https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge)](mailto:seodes105@gmail.com)
+[![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=flat-square)](https://juwonseo.pages.dev/)
+[![Profile](https://img.shields.io/badge/Profile-pinnn.me-111111?style=flat-square)](https://pinnn.me/@seodes105)
+[![Email](https://img.shields.io/badge/Email-seodes105%40gmail.com-111111?style=flat-square)](mailto:seodes105@gmail.com)
 
 </div>
 
-<img src="assets/stats.svg" width="100%" alt="21K+ PyPI downloads. Number 6 of 122 PyInstaller hook contributors by commits. 8 pull requests merged by PyInstaller. 3 live services run solo.">
+<table>
+<tr>
+<td width="250" align="center"><h3>21K+</h3>PyPI downloads</td>
+<td width="250" align="center"><h3>#6 of 122</h3>hook contributors</td>
+<td width="250" align="center"><h3>8</h3>PRs merged</td>
+<td width="250" align="center"><h3>3</h3>live services</td>
+</tr>
+</table>
 
-## Two libraries. Real problems. Shipped.
+## Libraries
 
 <table>
 <tr>
@@ -39,8 +42,7 @@ Python Software Foundation Contributing Member
 
 `pip install matchum`
 
-[![OpenSSF Baseline](https://www.bestpractices.dev/projects/15483/baseline)](https://www.bestpractices.dev/en/projects/15483/baseline-1)
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.23531936.svg)](https://doi.org/10.5281/zenodo.23531936)
+[OpenSSF Baseline](https://www.bestpractices.dev/en/projects/15483/baseline-1) · [DOI](https://doi.org/10.5281/zenodo.23531936) · [Changelog](https://github.com/sjw0328/matchum#변경-이력)
 
 </td>
 <td width="500" valign="top">
@@ -65,15 +67,15 @@ Python Software Foundation Contributing Member
 </tr>
 </table>
 
-## 8 for PyInstaller. Ranked #6 of 122.
+## PyInstaller contributions
 
 [PyInstaller](https://github.com/pyinstaller/pyinstaller) turns Python apps into executables. My hooks in [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) bundle the files each library needs, so apps using them keep working after packaging. **All 8 were reviewed and merged by a PyInstaller maintainer, in 8 days.**
 
 <table>
 <tr>
-<th width="300" align="left">Library</th>
+<th width="250" align="left">Library</th>
 <th width="500" align="left">What the hook bundles</th>
-<th width="200" align="left">Merged</th>
+<th width="250" align="left">Merged</th>
 </tr>
 <tr><td><b>holidays</b></td><td>Translations, country and market modules</td><td><a href="https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1082">#1082</a></td></tr>
 <tr><td><b>libsvm-official</b></td><td>Shared library loaded through ctypes</td><td><a href="https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1081">#1081</a></td></tr>
@@ -100,13 +102,13 @@ Python Software Foundation Contributing Member
 
 </details>
 
-## Not demos. Live services.
+## Live services
 
 <table>
 <tr>
 <th width="250" align="left">Service</th>
-<th width="450" align="left">What it does</th>
-<th width="300" align="left">Stack</th>
+<th width="500" align="left">What it does</th>
+<th width="250" align="left">Stack</th>
 </tr>
 <tr><td><b><a href="https://ntlgs.kro.kr">NTLGS GLOBAL</a></b></td><td>The world on one map: news, exchange rates, earthquakes, disasters and ship positions by country</td><td>Cloudflare Workers, D1, D3.js</td></tr>
 <tr><td><b><a href="https://토론하자.kro.kr">토론하자</a></b></td><td>Anonymous Korean debate platform with a live for/against ratio</td><td>Supabase, Tailwind CSS</td></tr>
@@ -115,7 +117,7 @@ Python Software Foundation Contributing Member
 
 **Also built:** [OMEGA X](https://github.com/sjw0328/source), a Windows optimization tool that measures first and acts second (GPL-3.0) · OMEGA 15, an all-in-one PC utility · [Good Source](https://www.youtube.com/channel/UCVIIujuomR_Mq7V4daqr3Fg/), a YouTube channel on open source and AI development
 
-## Built with
+## Stack
 
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
@@ -126,8 +128,6 @@ Python Software Foundation Contributing Member
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind%20CSS-111111?style=flat-square&logo=tailwindcss&logoColor=white)
 ![D3.js](https://img.shields.io/badge/D3.js-111111?style=flat-square&logo=d3dotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111111?style=flat-square&logo=githubactions&logoColor=white)
-
-*Simple is best.*
 
 ---
 
