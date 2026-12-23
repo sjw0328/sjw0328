@@ -1,4 +1,4 @@
-<img src="assets/hero.svg" width="100%" alt="Juwon Seo. Founder & Maintainer of matchum and pyi-doctor. OMEGA SYSTEMS, South Korea.">
+<img src="assets/banner.svg" width="100%" alt="Juwon Seo. Founder & Maintainer of matchum and pyi-doctor. OMEGA SYSTEMS, South Korea.">
 
 <div align="center">
 
