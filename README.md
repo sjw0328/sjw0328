@@ -4,9 +4,10 @@
 
 ### Founder & Maintainer of [matchum](https://github.com/sjw0328/matchum) / [pyi-doctor](https://github.com/sjw0328/pyi-doctor)
 
-Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation) & OMEGA SYSTEMS · PSF Contributing Member
+Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation) & OMEGA SYSTEMS<br>
+Python Software Foundation Contributing Member
 
-**One student developer from South Korea. Published on PyPI, merged into PyInstaller.**<br>
+**One student developer from South Korea. Two libraries on PyPI, eight hooks merged into PyInstaller's official hook collection.**<br>
 *Simple is best.*
 
 [![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=flat-square)](https://juwonseo.pages.dev/)
@@ -17,10 +18,10 @@ Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-So
 
 <table>
 <tr>
-<td width="250" align="center"><h2>21k+</h2>PyPI downloads<br><sub>matchum + pyi-doctor</sub></td>
-<td width="250" align="center"><h2>8</h2>PRs merged<br><sub>PyInstaller hooks</sub></td>
-<td width="250" align="center"><h2>Top 10</h2>contributor<br><sub>pyinstaller-hooks-contrib</sub></td>
-<td width="250" align="center"><h2>3</h2>live services<br><sub>built and run solo</sub></td>
+<td width="250" align="center"><h3>21k+</h3>PyPI downloads<br><sub>matchum + pyi-doctor</sub></td>
+<td width="250" align="center"><h3>8</h3>PRs merged<br><sub>PyInstaller hooks</sub></td>
+<td width="250" align="center"><h3>Top 10</h3>contributor<br><sub>PyInstaller hooks</sub></td>
+<td width="250" align="center"><h3>3</h3>live services<br><sub>built and run solo</sub></td>
 </tr>
 </table>
 
@@ -70,9 +71,9 @@ Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-So
 </tr>
 </table>
 
-## Merged into PyInstaller
+## Merged into PyInstaller's official hooks
 
-[PyInstaller](https://github.com/pyinstaller/pyinstaller-hooks-contrib) turns Python apps into executables. These hooks bundle the files each library needs, so apps using them keep working after packaging. Every one was reviewed and merged by a PyInstaller maintainer.
+[PyInstaller](https://github.com/pyinstaller/pyinstaller) turns Python apps into executables. My hooks in [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) bundle the files each library needs, so apps using them keep working after packaging. Every one was reviewed and merged by a PyInstaller maintainer.
 
 <table>
 <tr>
