@@ -7,7 +7,7 @@
 Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation) & OMEGA SYSTEMS<br>
 Python Software Foundation Contributing Member
 
-**One student developer from South Korea. Two libraries on PyPI, eight hooks merged into PyInstaller's official hook collection.**<br>
+**One student developer from South Korea. I build it, ship it and run it.**<br>
 *Simple is best.*
 
 [![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=flat-square)](https://juwonseo.pages.dev/)
