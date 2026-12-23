@@ -1,3 +1,5 @@
+<img src="assets/hero.svg" width="100%" alt="Juwon Seo. Founder & Maintainer of matchum and pyi-doctor. South Korea.">
+
 <div align="center">
 
 # Juwon Seo · 서주원
@@ -7,25 +9,17 @@
 Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation) & OMEGA SYSTEMS<br>
 Python Software Foundation Contributing Member
 
-**One student developer from South Korea. I build it, ship it and run it.**<br>
-*Simple is best.*
+### One student. Zero teammates. 21,000+ downloads.
 
-[![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=flat-square)](https://juwonseo.pages.dev/)
-[![Profile](https://img.shields.io/badge/Profile-pinnn.me-111111?style=flat-square)](https://pinnn.me/@seodes105)
-[![Email](https://img.shields.io/badge/Email-seodes105%40gmail.com-111111?style=flat-square)](mailto:seodes105@gmail.com)
+[![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=for-the-badge)](https://juwonseo.pages.dev/)
+[![Profile](https://img.shields.io/badge/Profile-pinnn.me-111111?style=for-the-badge)](https://pinnn.me/@seodes105)
+[![Email](https://img.shields.io/badge/Email-Contact-111111?style=for-the-badge)](mailto:seodes105@gmail.com)
 
 </div>
 
-<table>
-<tr>
-<td width="250" align="center"><h3>21k+</h3>PyPI downloads<br><sub>matchum + pyi-doctor</sub></td>
-<td width="250" align="center"><h3>8</h3>PRs merged<br><sub>PyInstaller hooks</sub></td>
-<td width="250" align="center"><h3>Top 10</h3>contributor<br><sub>PyInstaller hooks</sub></td>
-<td width="250" align="center"><h3>3</h3>live services<br><sub>built and run solo</sub></td>
-</tr>
-</table>
+<img src="assets/stats.svg" width="100%" alt="21K+ PyPI downloads. Number 6 of 122 PyInstaller hook contributors by commits. 8 pull requests merged by PyInstaller. 3 live services run solo.">
 
-## Flagship projects
+## Two libraries. Real problems. Shipped.
 
 <table>
 <tr>
@@ -71,9 +65,9 @@ Python Software Foundation Contributing Member
 </tr>
 </table>
 
-## Merged into PyInstaller's official hooks
+## 8 for PyInstaller. Ranked #6 of 122.
 
-[PyInstaller](https://github.com/pyinstaller/pyinstaller) turns Python apps into executables. My hooks in [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) bundle the files each library needs, so apps using them keep working after packaging. Every one was reviewed and merged by a PyInstaller maintainer.
+[PyInstaller](https://github.com/pyinstaller/pyinstaller) turns Python apps into executables. My hooks in [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) bundle the files each library needs, so apps using them keep working after packaging. **All 8 were reviewed and merged by a PyInstaller maintainer, in 8 days.**
 
 <table>
 <tr>
@@ -106,7 +100,7 @@ Python Software Foundation Contributing Member
 
 </details>
 
-## Live and running
+## Not demos. Live services.
 
 <table>
 <tr>
@@ -121,7 +115,7 @@ Python Software Foundation Contributing Member
 
 **Also built:** [OMEGA X](https://github.com/sjw0328/source), a Windows optimization tool that measures first and acts second (GPL-3.0) · OMEGA 15, an all-in-one PC utility · [Good Source](https://www.youtube.com/channel/UCVIIujuomR_Mq7V4daqr3Fg/), a YouTube channel on open source and AI development
 
-## Stack
+## Built with
 
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=flat-square&logo=javascript&logoColor=white)
@@ -133,6 +127,8 @@ Python Software Foundation Contributing Member
 ![D3.js](https://img.shields.io/badge/D3.js-111111?style=flat-square&logo=d3dotjs&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-111111?style=flat-square&logo=githubactions&logoColor=white)
 
+*Simple is best.*
+
 ---
 
-<sub>Figures as of December 23, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor rank is by commits, bots excluded. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. Projects are provided as is (AS IS) under the license in each repository.</sub>
+<sub>Figures as of December 23, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor rank is by commits to pyinstaller-hooks-contrib, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. Projects are provided as is (AS IS) under the license in each repository.</sub>
