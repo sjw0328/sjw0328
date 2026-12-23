@@ -3,7 +3,8 @@
 <div align="center">
 
 **Juwon Seo (서주원)** · Founder & Maintainer of **[matchum](https://github.com/sjw0328/matchum)** / **[pyi-doctor](https://github.com/sjw0328/pyi-doctor)**<br>
-Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation) · Python Software Foundation Contributing Member
+Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation)<br>
+Python Software Foundation Contributing Member
 
 **One student. Zero teammates. 21,000+ downloads.**
 
