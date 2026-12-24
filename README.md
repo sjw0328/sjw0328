@@ -18,7 +18,7 @@ Python Software Foundation Contributing Member
 <tr>
 <td width="250" align="center"><h3>21K+</h3>PyPI downloads</td>
 <td width="250" align="center"><h3>#6 of 122</h3>hook contributors</td>
-<td width="250" align="center"><h3>8</h3>PRs merged</td>
+<td width="250" align="center"><h3>11</h3>PRs merged</td>
 <td width="250" align="center"><h3>3</h3>live services</td>
 </tr>
 </table>
@@ -88,7 +88,22 @@ Python Software Foundation Contributing Member
 <tr><td><b>marimo</b></td><td>Web frontend, metadata, runtime imports</td><td><a href="https://github.com/pyinstaller/pyinstaller-hooks-contrib/pull/1070">#1070</a></td></tr>
 </table>
 
-**In review:** [edge-tts](https://github.com/rany2/edge-tts/pulls?q=is%3Apr+author%3Asjw0328) · [python-sounddevice](https://github.com/spatialaudio/python-sounddevice/pulls?q=is%3Apr+author%3Asjw0328) · [MDN Web Docs](https://github.com/mdn/translated-content/pulls?q=is%3Apr+author%3Asjw0328)
+## edge-tts contributions
+
+[edge-tts](https://github.com/rany2/edge-tts) is a Python library and command-line tool for Microsoft Edge's online text-to-speech. **All 3 fixes were merged by its maintainer in 2 days, tied for #4 among contributors.**
+
+<table>
+<tr>
+<th width="250" align="left">Area</th>
+<th width="500" align="left">What the fix does</th>
+<th width="250" align="left">Merged</th>
+</tr>
+<tr><td><b>Text splitting</b></td><td>Splits long Chinese and Japanese text after punctuation instead of mid-sentence</td><td><a href="https://github.com/rany2/edge-tts/pull/563">#563</a></td></tr>
+<tr><td><b>Command line</b></td><td>Lets the first Ctrl+C cancel on Python 3.11 and later</td><td><a href="https://github.com/rany2/edge-tts/pull/562">#562</a></td></tr>
+<tr><td><b>edge-playback</b></td><td>Runs the edge-tts from the same environment and reports mpv failures</td><td><a href="https://github.com/rany2/edge-tts/pull/561">#561</a></td></tr>
+</table>
+
+**In review:** [python-sounddevice](https://github.com/spatialaudio/python-sounddevice/pulls?q=is%3Apr+author%3Asjw0328) · [MDN Web Docs](https://github.com/mdn/translated-content/pulls?q=is%3Apr+author%3Asjw0328)
 
 <details>
 <summary><b>Antivirus false positives: help given to 4 projects</b></summary>
@@ -132,4 +147,4 @@ Python Software Foundation Contributing Member
 
 ---
 
-<sub>Figures as of December 23, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor rank is by commits to pyinstaller-hooks-contrib, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. Projects are provided as is (AS IS) under the license in each repository.</sub>
+<sub>Downloads as of December 23, 2026; contributions as of December 24, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor ranks are by commits to each repository, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. Projects are provided as is (AS IS) under the license in each repository.</sub>
