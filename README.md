@@ -6,6 +6,8 @@
 Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation)<br>
 Python Software Foundation Contributing Member
 
+**#6 contributor** to [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) · **#4 contributor (tied)** to [edge-tts](https://github.com/rany2/edge-tts)
+
 **One student. Zero teammates. 21,000+ downloads.**
 
 [![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=flat-square)](https://juwonseo.pages.dev/)
@@ -16,10 +18,11 @@ Python Software Foundation Contributing Member
 
 <table>
 <tr>
-<td width="250" align="center"><h3>21K+</h3>PyPI downloads</td>
-<td width="250" align="center"><h3>#6 of 122</h3>hook contributors</td>
-<td width="250" align="center"><h3>11</h3>PRs merged</td>
-<td width="250" align="center"><h3>3</h3>live services</td>
+<td width="200" align="center"><h3>21K+</h3>PyPI downloads</td>
+<td width="200" align="center"><h3>#6 of 122</h3>PyInstaller hooks</td>
+<td width="200" align="center"><h3>#4 of 37</h3>edge-tts (tied)</td>
+<td width="200" align="center"><h3>11</h3>PRs merged</td>
+<td width="200" align="center"><h3>3</h3>live services</td>
 </tr>
 </table>
 
