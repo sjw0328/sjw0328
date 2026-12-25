@@ -8,7 +8,7 @@ Python Software Foundation Contributing Member
 
 **#6 contributor** to [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) · **#4 contributor (tied)** to [edge-tts](https://github.com/rany2/edge-tts)
 
-**One student. Zero teammates. 21,000+ downloads.**
+**One student. Zero teammates. 24,000+ downloads.**
 
 [![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=flat-square)](https://juwonseo.pages.dev/)
 [![Profile](https://img.shields.io/badge/Profile-pinnn.me-111111?style=flat-square)](https://pinnn.me/@seodes105)
@@ -18,7 +18,7 @@ Python Software Foundation Contributing Member
 
 <table>
 <tr>
-<td width="200" align="center"><h3>21K+</h3>PyPI downloads</td>
+<td width="200" align="center"><h3>24K+</h3>PyPI downloads</td>
 <td width="200" align="center"><h3>#6 of 122</h3>PyInstaller hooks</td>
 <td width="200" align="center"><h3>#4 of 37</h3>edge-tts (tied)</td>
 <td width="200" align="center"><h3>11</h3>PRs merged</td>
@@ -150,4 +150,4 @@ Python Software Foundation Contributing Member
 
 ---
 
-<sub>Downloads as of December 23, 2026; contributions as of December 24, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor ranks are by commits to each repository, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. Projects are provided as is (AS IS) under the license in each repository.</sub>
+<sub>Downloads as of December 25, 2026; contributions as of December 24, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor ranks are by commits to each repository, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. Projects are provided as is (AS IS) under the license in each repository.</sub>
