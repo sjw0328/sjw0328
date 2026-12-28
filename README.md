@@ -136,6 +136,17 @@ Python Software Foundation Contributing Member
 
 **Also built:** [OMEGA X](https://github.com/sjw0328/source), a Windows optimization tool that measures first and acts second (GPL-3.0) · OMEGA 15, an all-in-one PC utility · [Good Source](https://www.youtube.com/channel/UCVIIujuomR_Mq7V4daqr3Fg/), a YouTube channel on open source and AI development
 
+## Game development
+
+<table>
+<tr>
+<th width="250" align="left">Game</th>
+<th width="500" align="left">What it is</th>
+<th width="250" align="left">Platform</th>
+</tr>
+<tr><td><b><a href="https://www.roblox.com/games/117215893587233">남해군 차량 시뮬레이터</a></b><br>Namhae Vehicle Simulator</td><td>A driving game by a student developer, set in Namhae, South Korea: a fishing harbor, coastal roads, farmland and a red suspension bridge. The map is being rebuilt.</td><td>Roblox, mobile supported</td></tr>
+</table>
+
 ## Stack
 
 ![Python](https://img.shields.io/badge/Python-111111?style=flat-square&logo=python&logoColor=white)
