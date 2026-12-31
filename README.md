@@ -1,14 +1,14 @@
-<img src="assets/banner.svg" width="100%" alt="Juwon Seo. Founder & Maintainer of matchum and pyi-doctor. OMEGA SYSTEMS, South Korea.">
+<img src="assets/banner.svg" width="100%" alt="Juwon Seo. Founder & Maintainer of matchum, pyi-doctor and safetrim. OMEGA SYSTEMS, South Korea.">
 
 <div align="center">
 
-**Juwon Seo (서주원)** · Founder & Maintainer of **[matchum](https://github.com/sjw0328/matchum)** / **[pyi-doctor](https://github.com/sjw0328/pyi-doctor)**<br>
+**Juwon Seo (서주원)** · Founder & Maintainer of **[matchum](https://github.com/sjw0328/matchum)** / **[pyi-doctor](https://github.com/sjw0328/pyi-doctor)** / **[safetrim](https://github.com/sjw0328/safetrim)**<br>
 Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation)<br>
 Python Software Foundation Contributing Member
 
 **#6 contributor** to [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) · **#4 contributor (tied)** to [edge-tts](https://github.com/rany2/edge-tts)
 
-**One student. Zero teammates. 24,000+ downloads.**
+**One student. Zero teammates. 30,000+ downloads.**
 
 [![Website](https://img.shields.io/badge/Website-juwonseo.pages.dev-111111?style=flat-square)](https://juwonseo.pages.dev/)
 [![Profile](https://img.shields.io/badge/Profile-pinnn.me-111111?style=flat-square)](https://pinnn.me/@seodes105)
@@ -18,10 +18,10 @@ Python Software Foundation Contributing Member
 
 <table>
 <tr>
-<td width="200" align="center"><h3>24K+</h3>PyPI downloads</td>
+<td width="200" align="center"><h3>30K+</h3>PyPI downloads</td>
 <td width="200" align="center"><h3>#6 of 122</h3>PyInstaller hooks</td>
-<td width="200" align="center"><h3>#4 of 37</h3>edge-tts (tied)</td>
-<td width="200" align="center"><h3>11</h3>PRs merged</td>
+<td width="200" align="center"><h3>#4 of 41</h3>edge-tts (tied)</td>
+<td width="200" align="center"><h3>13</h3>PRs merged</td>
 <td width="200" align="center"><h3>3</h3>live services</td>
 </tr>
 </table>
@@ -69,6 +69,26 @@ Python Software Foundation Contributing Member
 
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [safetrim](https://github.com/sjw0328/safetrim)
+**Makes packaged Python apps smaller: removes unused files, runs the app, puts back what broke.**
+
+[![PyPI](https://img.shields.io/pypi/v/safetrim?style=flat-square&color=111111)](https://pypi.org/project/safetrim/)
+[![Downloads](https://static.pepy.tech/personalized-badge/safetrim?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=BLACK&left_text=downloads)](https://pepy.tech/projects/safetrim)
+
+- PyInstaller folders, virtual environments and AWS Lambda packages
+- Example venv (pandas, matplotlib, requests): 184 → 70 MB
+- The original folder is not modified, and removed files can be restored
+- Command line, Python API and a window (English and Korean), zero dependencies
+
+`pip install safetrim`
+
+[한국어](https://github.com/sjw0328/safetrim/blob/main/README.ko.md) · [Changelog](https://github.com/sjw0328/safetrim/blob/main/CHANGELOG.md)
+
+</td>
+</tr>
 </table>
 
 ## PyInstaller contributions
@@ -106,7 +126,21 @@ Python Software Foundation Contributing Member
 <tr><td><b>edge-playback</b></td><td>Runs the edge-tts from the same environment and reports mpv failures</td><td><a href="https://github.com/rany2/edge-tts/pull/561">#561</a></td></tr>
 </table>
 
-**In review:** [python-sounddevice](https://github.com/spatialaudio/python-sounddevice/pulls?q=is%3Apr+author%3Asjw0328) · [MDN Web Docs](https://github.com/mdn/translated-content/pulls?q=is%3Apr+author%3Asjw0328)
+## python-sounddevice contributions
+
+[python-sounddevice](https://github.com/spatialaudio/python-sounddevice) plays and records sound from Python through PortAudio. **Both fixes were merged by its maintainer.**
+
+<table>
+<tr>
+<th width="250" align="left">Area</th>
+<th width="500" align="left">What the fix does</th>
+<th width="250" align="left">Merged</th>
+</tr>
+<tr><td><b>Device selection</b></td><td>Accepts NumPy integers as device IDs</td><td><a href="https://github.com/spatialaudio/python-sounddevice/pull/657">#657</a></td></tr>
+<tr><td><b>Streams</b></td><td>Closes the stream if starting it fails</td><td><a href="https://github.com/spatialaudio/python-sounddevice/pull/656">#656</a></td></tr>
+</table>
+
+**In review:** [pykrx](https://github.com/sharebook-kr/pykrx/pulls?q=is%3Apr+author%3Asjw0328) · [MDN Web Docs](https://github.com/mdn/translated-content/pulls?q=is%3Apr+author%3Asjw0328)
 
 <details>
 <summary><b>Antivirus false positives: help given to 4 projects</b></summary>
@@ -161,4 +195,4 @@ Python Software Foundation Contributing Member
 
 ---
 
-<sub>Downloads as of December 25, 2026; contributions as of December 24, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor ranks are by commits to each repository, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. Projects are provided as is (AS IS) under the license in each repository.</sub>
+<sub>Downloads and contributions as of December 31, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor ranks are by commits to each repository, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. safetrim judges only what your checks run; test the trimmed result before you distribute it. Projects are provided as is (AS IS) under the license in each repository.</sub>
