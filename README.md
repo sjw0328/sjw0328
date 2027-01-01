@@ -6,7 +6,7 @@
 Founder of [Meridian Open Source Foundation](https://github.com/Meridian-Open-Source-Foundation)<br>
 Python Software Foundation Contributing Member
 
-**#6 contributor** to [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) · **#4 contributor (tied)** to [edge-tts](https://github.com/rany2/edge-tts)
+**#6 contributor** to [pyinstaller-hooks-contrib](https://github.com/pyinstaller/pyinstaller-hooks-contrib) · **#4 contributor (tied)** to [edge-tts](https://github.com/rany2/edge-tts) · **#4 contributor (tied)** to [python-sounddevice](https://github.com/spatialaudio/python-sounddevice)
 
 **One student. Zero teammates. 30,000+ downloads.**
 
@@ -18,11 +18,12 @@ Python Software Foundation Contributing Member
 
 <table>
 <tr>
-<td width="200" align="center"><h3>30K+</h3>PyPI downloads</td>
-<td width="200" align="center"><h3>#6 of 122</h3>PyInstaller hooks</td>
-<td width="200" align="center"><h3>#4 of 41</h3>edge-tts (tied)</td>
-<td width="200" align="center"><h3>13</h3>PRs merged</td>
-<td width="200" align="center"><h3>3</h3>live services</td>
+<td width="166" align="center"><h3>30K+</h3>PyPI downloads</td>
+<td width="166" align="center"><h3>#6 of 122</h3>PyInstaller hooks</td>
+<td width="166" align="center"><h3>#4 of 41</h3>edge-tts (tied)</td>
+<td width="166" align="center"><h3>#4 of 29</h3>sounddevice (tied)</td>
+<td width="166" align="center"><h3>13</h3>PRs merged</td>
+<td width="166" align="center"><h3>3</h3>live services</td>
 </tr>
 </table>
 
@@ -128,7 +129,7 @@ Python Software Foundation Contributing Member
 
 ## python-sounddevice contributions
 
-[python-sounddevice](https://github.com/spatialaudio/python-sounddevice) plays and records sound from Python through PortAudio. **Both fixes were merged by its maintainer.**
+[python-sounddevice](https://github.com/spatialaudio/python-sounddevice) plays and records sound from Python through PortAudio. **Both fixes were merged by its maintainer, tied for #4 among contributors.**
 
 <table>
 <tr>
@@ -195,4 +196,4 @@ Python Software Foundation Contributing Member
 
 ---
 
-<sub>Downloads and contributions as of December 31, 2026. Downloads are pepy.tech totals and include CI traffic. Contributor ranks are by commits to each repository, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. safetrim judges only what your checks run; test the trimmed result before you distribute it. Projects are provided as is (AS IS) under the license in each repository.</sub>
+<sub>Downloads as of December 31, 2026; contributions as of January 1, 2027. Downloads are pepy.tech totals and include CI traffic. Contributor ranks are by commits to each repository, bots excluded and duplicate names merged. matchum is an early (0.x) version and detects registered rules only. pyi-doctor compiles the setup wizard on Windows only; test on Windows before you distribute. safetrim judges only what your checks run; test the trimmed result before you distribute it. Projects are provided as is (AS IS) under the license in each repository.</sub>
