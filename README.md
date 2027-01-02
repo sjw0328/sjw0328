@@ -38,6 +38,7 @@ Python Software Foundation Contributing Member
 
 [![PyPI](https://img.shields.io/pypi/v/matchum?style=flat-square&color=111111)](https://pypi.org/project/matchum/)
 [![Downloads](https://static.pepy.tech/personalized-badge/matchum?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=BLACK&left_text=downloads)](https://pepy.tech/projects/matchum)
+[![DeepWiki](https://img.shields.io/badge/DeepWiki-Ask-111111?style=flat-square)](https://deepwiki.com/sjw0328/matchum)
 
 - About 1,200 rules, zero dependencies
 - Your text stays on your machine
@@ -57,6 +58,7 @@ Python Software Foundation Contributing Member
 
 [![PyPI](https://img.shields.io/pypi/v/pyi-doctor?style=flat-square&color=111111)](https://pypi.org/project/pyi-doctor/)
 [![Downloads](https://static.pepy.tech/personalized-badge/pyi-doctor?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=BLACK&left_text=downloads)](https://pepy.tech/projects/pyi-doctor)
+[![DeepWiki](https://img.shields.io/badge/DeepWiki-Ask-111111?style=flat-square)](https://deepwiki.com/sjw0328/pyi-doctor)
 
 - Portable exe and setup wizard together
 - Finds "works on my PC only" problems
@@ -78,6 +80,7 @@ Python Software Foundation Contributing Member
 
 [![PyPI](https://img.shields.io/pypi/v/safetrim?style=flat-square&color=111111)](https://pypi.org/project/safetrim/)
 [![Downloads](https://static.pepy.tech/personalized-badge/safetrim?period=total&units=INTERNATIONAL_SYSTEM&left_color=GREY&right_color=BLACK&left_text=downloads)](https://pepy.tech/projects/safetrim)
+[![DeepWiki](https://img.shields.io/badge/DeepWiki-Ask-111111?style=flat-square)](https://deepwiki.com/sjw0328/safetrim)
 
 - PyInstaller folders, virtual environments and AWS Lambda packages
 - Example venv (pandas, matplotlib, requests): 184 → 70 MB
